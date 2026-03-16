@@ -1,0 +1,38 @@
+.errorPage {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px var(--global-padding);
+}
+
+.errorPage h1 {
+  font-size: 3rem;
+  margin-bottom: 8px;
+}
+
+.statusText {
+  font-size: 1.5rem;
+  color: var(--dark2);
+}
+
+.message {
+  color: var(--dark2);
+  margin-bottom: 24px;
+}
+
+.returnHomeButton {
+  padding: 12px 24px;
+  background-color: var(--primary);
+  color: var(--white);
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.returnHomeButton:hover {
+  background-color: var(--primary-hover);
+}

@@ -1,0 +1,56 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.imageGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.imageItem {
+  text-align: center;
+}
+
+.breedName {
+  margin-top: 8px;
+  font-weight: 500;
+  text-transform: capitalize;
+  color: var(--dark);
+}
+
+.emptyState {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--dark2);
+}
+
+.emptyState p {
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.browseLink {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: var(--primary);
+  color: var(--white);
+  border-radius: var(--border-radius);
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.browseLink:hover {
+  background-color: var(--primary-hover);
+  text-decoration: none;
+}

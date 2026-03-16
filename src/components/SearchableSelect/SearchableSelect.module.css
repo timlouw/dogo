@@ -1,0 +1,86 @@
+.container {
+  position: relative;
+}
+
+.inputWrapper {
+  display: flex;
+  align-items: center;
+  border: 2px solid var(--dark3);
+  border-radius: var(--border-radius);
+  background-color: var(--white);
+  padding: 0 12px;
+  transition: border-color 0.2s;
+}
+
+.inputWrapper:focus-within {
+  border-color: var(--primary);
+}
+
+.icon {
+  color: var(--dark2);
+  flex-shrink: 0;
+}
+
+.input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 12px;
+  font-size: 16px;
+  background: transparent;
+  color: var(--dark);
+  text-transform: capitalize;
+}
+
+.input::placeholder {
+  text-transform: capitalize;
+  color: var(--dark2);
+}
+
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+  background-color: var(--white);
+  border: 1px solid var(--dark3);
+  border-radius: var(--border-radius);
+  max-height: 280px;
+  overflow-y: auto;
+  z-index: 10;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.option {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  background: none;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--dark);
+  text-transform: capitalize;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.option:hover {
+  background-color: var(--dark3);
+}
+
+.option.selected {
+  background-color: var(--primary);
+  color: var(--white);
+}
+
+.noResults {
+  padding: 12px;
+  color: var(--dark2);
+  font-size: 14px;
+  text-align: center;
+}

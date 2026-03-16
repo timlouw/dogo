@@ -1,0 +1,48 @@
+.imageCard {
+  position: relative;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  background-color: var(--white);
+  border: 1px solid var(--dark3);
+}
+
+.image {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.favouriteButton {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--dark3);
+  transition:
+    color 0.2s,
+    background-color 0.2s,
+    transform 0.2s;
+  backdrop-filter: blur(4px);
+}
+
+.favouriteButton:hover {
+  transform: scale(1.1);
+  color: var(--favourite);
+}
+
+.active {
+  color: var(--favourite);
+}
+
+.active:hover {
+  color: var(--favourite-hover);
+}

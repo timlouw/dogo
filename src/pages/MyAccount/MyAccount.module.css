@@ -1,0 +1,78 @@
+.accountPage {
+  display: flex;
+  justify-content: center;
+  padding: 40px var(--global-padding);
+  height: 100%;
+  overflow-y: auto;
+}
+
+.accountCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  max-width: 480px;
+  padding: 40px;
+  background-color: var(--white);
+  border-radius: var(--border-radius);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  height: fit-content;
+}
+
+.avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--primary);
+}
+
+.name {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--dark);
+  margin: 0;
+}
+
+.infoList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.infoRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--dark3);
+}
+
+.infoLabel {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--dark2);
+}
+
+.infoValue {
+  font-size: 14px;
+  color: var(--dark);
+}
+
+.logoutButton {
+  padding: 10px 32px;
+  background-color: var(--error);
+  color: var(--white);
+  border: none;
+  border-radius: var(--border-radius);
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.logoutButton:hover {
+  background-color: var(--favourite-hover);
+}

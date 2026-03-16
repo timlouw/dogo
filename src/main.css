@@ -1,0 +1,61 @@
+:root {
+  font-family: system-ui, -apple-system, sans-serif;
+  font-weight: 400;
+
+  --global-padding: 1rem;
+  --navbar-height: 60px;
+  --border-radius: 6px;
+
+  --cloudsmiths-primary: #0d242d;
+  --cloudsmiths-secondary: #05d18c;
+  --cloudsmiths-tertiary: #af65ff;
+
+  --primary: var(--cloudsmiths-secondary);
+  --primary-hover: #04b578;
+  --primary-background: var(--cloudsmiths-primary);
+  --secondary: #fdb52a;
+  --favourite: #ff5a65;
+  --favourite-hover: #dc2b2b;
+
+  --dark: #0d242d;
+  --dark2: #636a77;
+  --dark3: #d5d8de;
+  --light: #fafbfc;
+
+  --white: #ffffff;
+  --black: #000000;
+  --error: #dc2b2b;
+
+  color: var(--dark);
+  background: var(--light);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+img {
+  max-width: 100%;
+}

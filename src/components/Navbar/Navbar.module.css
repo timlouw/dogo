@@ -1,0 +1,129 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--primary-background);
+  padding: 0 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: var(--navbar-height);
+}
+
+.logoLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--white);
+}
+
+.logoLink:hover {
+  text-decoration: none;
+}
+
+.logoIcon {
+  font-size: 28px;
+}
+
+.logoText {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.navRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navigationButtonsContainer {
+  display: flex;
+  gap: 8px;
+}
+
+.navigationButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  text-decoration: none;
+  color: var(--light);
+  background-color: transparent;
+  border: none;
+  border-radius: var(--border-radius);
+  transition: background-color 0.2s;
+  position: relative;
+}
+
+.navigationButton:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  text-decoration: none;
+}
+
+.navigationText {
+  font-weight: 500;
+}
+
+@media screen and (max-width: 500px) {
+  .navigationText {
+    display: none;
+  }
+}
+
+.navigationIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.active {
+  background-color: var(--primary);
+}
+
+.favouriteCounter {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  background-color: var(--favourite);
+  color: var(--white);
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.userLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  text-decoration: none;
+  color: var(--light);
+  border-radius: var(--border-radius);
+  transition: background-color 0.2s;
+}
+
+.userLink:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  text-decoration: none;
+}
+
+.userLink.active {
+  background-color: var(--primary);
+}
+
+.userName {
+  font-weight: 500;
+  font-size: 14px;
+}
+
+@media screen and (max-width: 500px) {
+  .userName {
+    display: none;
+  }
+}
